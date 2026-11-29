@@ -1,0 +1,17 @@
+# Local browser checks and preview logs
+.qa/
+
+# Python caches and temporary preparation files
+__pycache__/
+*.py[cod]
+.dna/prepared-collection/
+
+# Local environment and editor settings
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

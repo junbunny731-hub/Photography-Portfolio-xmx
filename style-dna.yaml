@@ -1,0 +1,49 @@
+status: regenerated-from-user-folders
+trip: "在光与日常之间，收集片刻" # 新照片包含自然、空间、静物与人物，不沿用试作餐桌主题
+source: "../照片"
+classification: "严格按用户人工分类，不用色彩聚类重新分组"
+style_preference: "深底、柔缓；用户本轮要求改为无衬线字体"
+sound_choice: "沿用用户确认的若有若无"
+hero: {word: MOMENTS, sub: "", categories_entry: "点击分类名称一行打开目录"}
+evidence:
+  count: 54
+  tone: mid
+  contrast: normal
+  chroma: muted
+  temperature: neutral
+  hue_spread: varied
+  night_share_guess: 0.44
+  portrait_share: 0.37
+  source: .dna/dna-seed.json
+color:
+  paper: "#121212" # 新分析的 paper_dark_option；极光与光影的大面积暗部适合深底，用户已选择深底
+  ink: "#FAFAF8" # 新分析的 ink_on_dark_option；整组 neutral
+  accent: "#02A1B6" # 生活第 01 张茶壶，accent_candidates[0]，色相187°，不偏移；海与天空呼应
+  on_accent: "#121212" # 新强调色偏亮，深色字比浅色字对比更高
+type:
+  display: Inter
+  weight: 800
+  cjk: Noto Sans SC
+  stretch: normal
+  case: mixed
+  evidence: "用户明确要求无衬线字体；Inter 与 Noto Sans SC 同步应用于界面和点阵标题"
+motion: {character: 柔软, drift: 0.0018, follow: 0.05, spring: 0.035, damp: 0.88, repel: 75, gather: 1200, develop: 1700}
+texture: {dots: circle, styles: [orig, ink, dot, block]}
+sound:
+  scale: [0, 2, 4, 7, 9] # 没有统一地域，以大调五声对应作品集的平和基调
+  base: 57
+  presence: 0.6
+  evidence: "用户明确确认声音若有若无；各分类的风、浪、持续音、电钢、鸟鸣与拨弦根据照片题材重新配方"
+chapters:
+  - { name: "雾与岸", en: "Mist", count: 4, source: "../照片/晨雾" }
+  - { name: "海与天", en: "Sea", count: 4, source: "../照片/海" }
+  - { name: "夜与梦", en: "Aurora", count: 4, source: "../照片/极光" }
+  - { name: "枝与春", en: "Flowers", count: 4, source: "../照片/花卉" }
+  - { name: "叶与风", en: "Life", count: 4, source: "../照片/生机" }
+  - { name: "明与暗", en: "Light", count: 8, source: "../照片/光影" }
+  - { name: "线与面", en: "Spaces", count: 8, source: "../照片/空间" }
+  - { name: "朝与暮", en: "Everyday", count: 4, source: "../照片/生活" }
+  - { name: "我与世界", en: "Solitude", count: 7, source: "../照片/一人" }
+  - { name: "你与我", en: "Together", count: 7, source: "../照片/多人" }
+swaps: [] # 保留照片环和横向章节，新增分类目录不替换部件
+differences_from_example: [深底, 蓝青强调色, Inter字体, 柔软动效, 大调五声, 按用户文件夹的十类题材]

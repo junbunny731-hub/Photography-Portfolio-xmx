@@ -1,0 +1,3820 @@
+{
+ "summary": {
+  "count": 54,
+  "tone": "mid",
+  "contrast": "normal",
+  "chroma": "muted",
+  "temperature": "neutral",
+  "hue_spread": "varied",
+  "dominant_hue": 138,
+  "night_share": 0.44,
+  "portrait_share": 0.37,
+  "raw": {
+   "luminance": 0.377,
+   "saturation": 0.084,
+   "warmth": -0.009,
+   "hue_concentration": 0.286
+  }
+ },
+ "accent_candidates": [
+  {
+   "hex": "#02A1B6",
+   "from": "08-everyday-39a951535581",
+   "hue": 187,
+   "chroma": 0.706,
+   "share": 0.034,
+   "score": 0.214
+  },
+  {
+   "hex": "#D48931",
+   "from": "08-everyday-37f8d8dc6818",
+   "hue": 32,
+   "chroma": 0.639,
+   "share": 0.036,
+   "score": 0.176
+  },
+  {
+   "hex": "#4F7EBE",
+   "from": "07-spaces-c3a7e7e5ef7d",
+   "hue": 215,
+   "chroma": 0.435,
+   "share": 0.035,
+   "score": 0.081
+  },
+  {
+   "hex": "#6BAB4D",
+   "from": "03-aurora-e5a9e21c275f",
+   "hue": 101,
+   "chroma": 0.369,
+   "share": 0.118,
+   "score": 0.07
+  }
+ ],
+ "paper_ink": {
+  "paper_light": "#FAFAF8",
+  "ink": "#121212",
+  "paper_dark_option": "#121212",
+  "ink_on_dark_option": "#FAFAF8"
+ },
+ "chapter_draft_by_color": [
+  [
+   "06-light-4ccf4a54f1da",
+   "08-everyday-e361dd396933"
+  ],
+  [
+   "03-aurora-e5a9e21c275f",
+   "03-aurora-ef9d31a1ca1d",
+   "03-aurora-f354bb0c0a62",
+   "05-life-2dd0d7ed3b5e",
+   "05-life-80f14525e3d1",
+   "05-life-d238e79a9d5f",
+   "08-everyday-39a951535581"
+  ],
+  [
+   "03-aurora-f9e2eff0fa5e",
+   "06-light-6d376a9f0ae0",
+   "06-light-9760cf2fc8f0",
+   "06-light-b510a6053bcf",
+   "08-everyday-37f8d8dc6818",
+   "08-everyday-5065a77ddca9",
+   "09-solitude-61f12e0288fe",
+   "10-together-7d79a30bffa1",
+   "10-together-cb2f0cfb47c3"
+  ],
+  [
+   "07-spaces-8806f34d14ea",
+   "09-solitude-32b83cb7b7bc",
+   "09-solitude-7adb5ebb6e72"
+  ],
+  [
+   "01-mist-3990ac1734c9",
+   "01-mist-c930263e6981",
+   "07-spaces-e0f9f99cc23f",
+   "09-solitude-b06dcb3eb7f1"
+  ],
+  [
+   "01-mist-6abd82b5b791",
+   "01-mist-6ffa2e94afd6",
+   "02-sea-897b956a5489",
+   "02-sea-be653d88e262",
+   "02-sea-c3a495f7d767",
+   "02-sea-d0883b72b358",
+   "04-flowers-c3d4ea7c8846",
+   "04-flowers-e7610ee9c4e2",
+   "05-life-a73a103545f9",
+   "06-light-68909419045a",
+   "06-light-7ef62845156d",
+   "06-light-e876c83d8a31",
+   "07-spaces-738dde04c38a",
+   "07-spaces-94bacfbf9066",
+   "07-spaces-ac12802e0d9e",
+   "07-spaces-c3a7e7e5ef7d",
+   "09-solitude-0edc37313386",
+   "10-together-111c38afc8c5",
+   "10-together-cc1a9666a3b8"
+  ],
+  [
+   "04-flowers-c6b9a9add428",
+   "04-flowers-e10c0a2c6030",
+   "06-light-bbd1f97bc51e",
+   "07-spaces-ef5028ae9c0c",
+   "07-spaces-fec6039f560c",
+   "09-solitude-75015a431b0d",
+   "09-solitude-ede2eade351a",
+   "10-together-31d953d268ef",
+   "10-together-38b3370610c1",
+   "10-together-6203ead140cd"
+  ]
+ ],
+ "photos": [
+  {
+   "file": "01-mist-3990ac1734c9.jpg",
+   "src": "01-mist-3990ac1734c9",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#BCADA3",
+     "rgb": [
+      188,
+      173,
+      163
+     ],
+     "share": 0.371
+    },
+    {
+     "hex": "#AD9D92",
+     "rgb": [
+      173,
+      157,
+      146
+     ],
+     "share": 0.258
+    },
+    {
+     "hex": "#92867E",
+     "rgb": [
+      146,
+      134,
+      126
+     ],
+     "share": 0.203
+    },
+    {
+     "hex": "#D0BEB1",
+     "rgb": [
+      208,
+      190,
+      177
+     ],
+     "share": 0.131
+    },
+    {
+     "hex": "#504E4A",
+     "rgb": [
+      80,
+      78,
+      74
+     ],
+     "share": 0.036
+    }
+   ],
+   "luminance": 0.638,
+   "contrast": 0.101,
+   "saturation": 0.096,
+   "warmth": 0.096,
+   "hue": null,
+   "hue_concentration": 0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "01-mist-6abd82b5b791.jpg",
+   "src": "01-mist-6abd82b5b791",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#B2ABA8",
+     "rgb": [
+      178,
+      171,
+      168
+     ],
+     "share": 0.288
+    },
+    {
+     "hex": "#C4BDBA",
+     "rgb": [
+      196,
+      189,
+      186
+     ],
+     "share": 0.236
+    },
+    {
+     "hex": "#67707B",
+     "rgb": [
+      103,
+      112,
+      123
+     ],
+     "share": 0.223
+    },
+    {
+     "hex": "#959395",
+     "rgb": [
+      149,
+      147,
+      149
+     ],
+     "share": 0.186
+    },
+    {
+     "hex": "#3A3D42",
+     "rgb": [
+      58,
+      61,
+      66
+     ],
+     "share": 0.067
+    }
+   ],
+   "luminance": 0.588,
+   "contrast": 0.156,
+   "saturation": 0.055,
+   "warmth": 0.001,
+   "hue": 211,
+   "hue_concentration": 0.887,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "01-mist-6ffa2e94afd6.jpg",
+   "src": "01-mist-6ffa2e94afd6",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#919AA2",
+     "rgb": [
+      145,
+      154,
+      162
+     ],
+     "share": 0.347
+    },
+    {
+     "hex": "#7E7C79",
+     "rgb": [
+      126,
+      124,
+      121
+     ],
+     "share": 0.218
+    },
+    {
+     "hex": "#768A9E",
+     "rgb": [
+      118,
+      138,
+      158
+     ],
+     "share": 0.165
+    },
+    {
+     "hex": "#AFA8A2",
+     "rgb": [
+      175,
+      168,
+      162
+     ],
+     "share": 0.162
+    },
+    {
+     "hex": "#4D4C4A",
+     "rgb": [
+      77,
+      76,
+      74
+     ],
+     "share": 0.108
+    }
+   ],
+   "luminance": 0.54,
+   "contrast": 0.109,
+   "saturation": 0.076,
+   "warmth": -0.035,
+   "hue": 210,
+   "hue_concentration": 1.0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "01-mist-c930263e6981.jpg",
+   "src": "01-mist-c930263e6981",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#978C85",
+     "rgb": [
+      151,
+      140,
+      133
+     ],
+     "share": 0.335
+    },
+    {
+     "hex": "#A59A93",
+     "rgb": [
+      165,
+      154,
+      147
+     ],
+     "share": 0.276
+    },
+    {
+     "hex": "#867A71",
+     "rgb": [
+      134,
+      122,
+      113
+     ],
+     "share": 0.235
+    },
+    {
+     "hex": "#BDAC9E",
+     "rgb": [
+      189,
+      172,
+      158
+     ],
+     "share": 0.09
+    },
+    {
+     "hex": "#6B635B",
+     "rgb": [
+      107,
+      99,
+      91
+     ],
+     "share": 0.065
+    }
+   ],
+   "luminance": 0.558,
+   "contrast": 0.079,
+   "saturation": 0.082,
+   "warmth": 0.078,
+   "hue": null,
+   "hue_concentration": 0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "02-sea-897b956a5489.jpg",
+   "src": "02-sea-897b956a5489",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#566875",
+     "rgb": [
+      86,
+      104,
+      117
+     ],
+     "share": 0.295
+    },
+    {
+     "hex": "#6E7E8A",
+     "rgb": [
+      110,
+      126,
+      138
+     ],
+     "share": 0.255
+    },
+    {
+     "hex": "#C2C3C9",
+     "rgb": [
+      194,
+      195,
+      201
+     ],
+     "share": 0.243
+    },
+    {
+     "hex": "#3B4C56",
+     "rgb": [
+      59,
+      76,
+      86
+     ],
+     "share": 0.127
+    },
+    {
+     "hex": "#A1A7AF",
+     "rgb": [
+      161,
+      167,
+      175
+     ],
+     "share": 0.081
+    }
+   ],
+   "luminance": 0.513,
+   "contrast": 0.171,
+   "saturation": 0.089,
+   "warmth": -0.088,
+   "hue": 203,
+   "hue_concentration": 0.998,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "02-sea-be653d88e262.jpg",
+   "src": "02-sea-be653d88e262",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#848A90",
+     "rgb": [
+      132,
+      138,
+      144
+     ],
+     "share": 0.323
+    },
+    {
+     "hex": "#B0B3B7",
+     "rgb": [
+      176,
+      179,
+      183
+     ],
+     "share": 0.225
+    },
+    {
+     "hex": "#6C767C",
+     "rgb": [
+      108,
+      118,
+      124
+     ],
+     "share": 0.221
+    },
+    {
+     "hex": "#9EA2A6",
+     "rgb": [
+      158,
+      162,
+      166
+     ],
+     "share": 0.187
+    },
+    {
+     "hex": "#383839",
+     "rgb": [
+      56,
+      56,
+      57
+     ],
+     "share": 0.044
+    }
+   ],
+   "luminance": 0.558,
+   "contrast": 0.119,
+   "saturation": 0.045,
+   "warmth": -0.04,
+   "hue": 205,
+   "hue_concentration": 0.826,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "02-sea-c3a495f7d767.jpg",
+   "src": "02-sea-c3a495f7d767",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#CBD8E0",
+     "rgb": [
+      203,
+      216,
+      224
+     ],
+     "share": 0.258
+    },
+    {
+     "hex": "#A3B7C5",
+     "rgb": [
+      163,
+      183,
+      197
+     ],
+     "share": 0.252
+    },
+    {
+     "hex": "#151B20",
+     "rgb": [
+      21,
+      27,
+      32
+     ],
+     "share": 0.179
+    },
+    {
+     "hex": "#496270",
+     "rgb": [
+      73,
+      98,
+      112
+     ],
+     "share": 0.156
+    },
+    {
+     "hex": "#788D9A",
+     "rgb": [
+      120,
+      141,
+      154
+     ],
+     "share": 0.155
+    }
+   ],
+   "luminance": 0.546,
+   "contrast": 0.266,
+   "saturation": 0.108,
+   "warmth": -0.107,
+   "hue": 203,
+   "hue_concentration": 0.999,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "02-sea-d0883b72b358.jpg",
+   "src": "02-sea-d0883b72b358",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#6A6D6F",
+     "rgb": [
+      106,
+      109,
+      111
+     ],
+     "share": 0.315
+    },
+    {
+     "hex": "#7E7E7E",
+     "rgb": [
+      126,
+      126,
+      126
+     ],
+     "share": 0.281
+    },
+    {
+     "hex": "#53585B",
+     "rgb": [
+      83,
+      88,
+      91
+     ],
+     "share": 0.194
+    },
+    {
+     "hex": "#958F8B",
+     "rgb": [
+      149,
+      143,
+      139
+     ],
+     "share": 0.141
+    },
+    {
+     "hex": "#313639",
+     "rgb": [
+      49,
+      54,
+      57
+     ],
+     "share": 0.069
+    }
+   ],
+   "luminance": 0.431,
+   "contrast": 0.098,
+   "saturation": 0.026,
+   "warmth": -0.009,
+   "hue": 212,
+   "hue_concentration": 1.0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "03-aurora-e5a9e21c275f.jpg",
+   "src": "03-aurora-e5a9e21c275f",
+   "w": 1200,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#010401",
+     "rgb": [
+      1,
+      4,
+      1
+     ],
+     "share": 0.356
+    },
+    {
+     "hex": "#3E723E",
+     "rgb": [
+      62,
+      114,
+      62
+     ],
+     "share": 0.232
+    },
+    {
+     "hex": "#275230",
+     "rgb": [
+      39,
+      82,
+      48
+     ],
+     "share": 0.227
+    },
+    {
+     "hex": "#6BAB4D",
+     "rgb": [
+      107,
+      171,
+      77
+     ],
+     "share": 0.118
+    },
+    {
+     "hex": "#132F15",
+     "rgb": [
+      19,
+      47,
+      21
+     ],
+     "share": 0.068
+    }
+   ],
+   "luminance": 0.224,
+   "contrast": 0.19,
+   "saturation": 0.147,
+   "warmth": 0.006,
+   "hue": 122,
+   "hue_concentration": 0.964,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#67AC4C",
+     "rgb": [
+      103,
+      172,
+      76
+     ],
+     "share": 0.059
+    },
+    {
+     "hex": "#4A843D",
+     "rgb": [
+      74,
+      132,
+      61
+     ],
+     "share": 0.04
+    },
+    {
+     "hex": "#9DD150",
+     "rgb": [
+      157,
+      209,
+      80
+     ],
+     "share": 0.017
+    }
+   ]
+  },
+  {
+   "file": "03-aurora-ef9d31a1ca1d.jpg",
+   "src": "03-aurora-ef9d31a1ca1d",
+   "w": 1200,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#385742",
+     "rgb": [
+      56,
+      87,
+      66
+     ],
+     "share": 0.264
+    },
+    {
+     "hex": "#010402",
+     "rgb": [
+      1,
+      4,
+      2
+     ],
+     "share": 0.219
+    },
+    {
+     "hex": "#1E362D",
+     "rgb": [
+      30,
+      54,
+      45
+     ],
+     "share": 0.202
+    },
+    {
+     "hex": "#59865D",
+     "rgb": [
+      89,
+      134,
+      93
+     ],
+     "share": 0.174
+    },
+    {
+     "hex": "#82B877",
+     "rgb": [
+      130,
+      184,
+      119
+     ],
+     "share": 0.141
+    }
+   ],
+   "luminance": 0.287,
+   "contrast": 0.205,
+   "saturation": 0.124,
+   "warmth": -0.019,
+   "hue": 134,
+   "hue_concentration": 0.941,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "03-aurora-f354bb0c0a62.jpg",
+   "src": "03-aurora-f354bb0c0a62",
+   "w": 1200,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#010101",
+     "rgb": [
+      1,
+      1,
+      1
+     ],
+     "share": 0.252
+    },
+    {
+     "hex": "#618B65",
+     "rgb": [
+      97,
+      139,
+      101
+     ],
+     "share": 0.225
+    },
+    {
+     "hex": "#293930",
+     "rgb": [
+      41,
+      57,
+      48
+     ],
+     "share": 0.22
+    },
+    {
+     "hex": "#3F5E46",
+     "rgb": [
+      63,
+      94,
+      70
+     ],
+     "share": 0.169
+    },
+    {
+     "hex": "#84B481",
+     "rgb": [
+      132,
+      180,
+      129
+     ],
+     "share": 0.135
+    }
+   ],
+   "luminance": 0.293,
+   "contrast": 0.218,
+   "saturation": 0.101,
+   "warmth": -0.013,
+   "hue": 129,
+   "hue_concentration": 0.984,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "03-aurora-f9e2eff0fa5e.jpg",
+   "src": "03-aurora-f9e2eff0fa5e",
+   "w": 1200,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#6F6653",
+     "rgb": [
+      111,
+      102,
+      83
+     ],
+     "share": 0.298
+    },
+    {
+     "hex": "#030201",
+     "rgb": [
+      3,
+      2,
+      1
+     ],
+     "share": 0.268
+    },
+    {
+     "hex": "#33352F",
+     "rgb": [
+      51,
+      53,
+      47
+     ],
+     "share": 0.194
+    },
+    {
+     "hex": "#4E4C42",
+     "rgb": [
+      78,
+      76,
+      66
+     ],
+     "share": 0.193
+    },
+    {
+     "hex": "#B1BC73",
+     "rgb": [
+      177,
+      188,
+      115
+     ],
+     "share": 0.047
+    }
+   ],
+   "luminance": 0.252,
+   "contrast": 0.184,
+   "saturation": 0.066,
+   "warmth": 0.06,
+   "hue": 49,
+   "hue_concentration": 0.912,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "04-flowers-c3d4ea7c8846.jpg",
+   "src": "04-flowers-c3d4ea7c8846",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#515660",
+     "rgb": [
+      81,
+      86,
+      96
+     ],
+     "share": 0.229
+    },
+    {
+     "hex": "#697285",
+     "rgb": [
+      105,
+      114,
+      133
+     ],
+     "share": 0.229
+    },
+    {
+     "hex": "#708BAD",
+     "rgb": [
+      112,
+      139,
+      173
+     ],
+     "share": 0.227
+    },
+    {
+     "hex": "#9DA7BD",
+     "rgb": [
+      157,
+      167,
+      189
+     ],
+     "share": 0.176
+    },
+    {
+     "hex": "#313437",
+     "rgb": [
+      49,
+      52,
+      55
+     ],
+     "share": 0.14
+    }
+   ],
+   "luminance": 0.441,
+   "contrast": 0.148,
+   "saturation": 0.144,
+   "warmth": -0.118,
+   "hue": 213,
+   "hue_concentration": 0.881,
+   "night_guess": false,
+   "vivid_spots": [
+    {
+     "hex": "#517BA7",
+     "rgb": [
+      81,
+      123,
+      167
+     ],
+     "share": 0.015
+    }
+   ]
+  },
+  {
+   "file": "04-flowers-c6b9a9add428.jpg",
+   "src": "04-flowers-c6b9a9add428",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#B4AEB1",
+     "rgb": [
+      180,
+      174,
+      177
+     ],
+     "share": 0.28
+    },
+    {
+     "hex": "#8E8B8C",
+     "rgb": [
+      142,
+      139,
+      140
+     ],
+     "share": 0.238
+    },
+    {
+     "hex": "#605F5D",
+     "rgb": [
+      96,
+      95,
+      93
+     ],
+     "share": 0.196
+    },
+    {
+     "hex": "#CFCAD0",
+     "rgb": [
+      207,
+      202,
+      208
+     ],
+     "share": 0.167
+    },
+    {
+     "hex": "#262521",
+     "rgb": [
+      38,
+      37,
+      33
+     ],
+     "share": 0.119
+    }
+   ],
+   "luminance": 0.546,
+   "contrast": 0.21,
+   "saturation": 0.029,
+   "warmth": 0.008,
+   "hue": 14,
+   "hue_concentration": 0.997,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "04-flowers-e10c0a2c6030.jpg",
+   "src": "04-flowers-e10c0a2c6030",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#656059",
+     "rgb": [
+      101,
+      96,
+      89
+     ],
+     "share": 0.312
+    },
+    {
+     "hex": "#42443C",
+     "rgb": [
+      66,
+      68,
+      60
+     ],
+     "share": 0.245
+    },
+    {
+     "hex": "#8F7770",
+     "rgb": [
+      143,
+      119,
+      112
+     ],
+     "share": 0.226
+    },
+    {
+     "hex": "#151512",
+     "rgb": [
+      21,
+      21,
+      18
+     ],
+     "share": 0.135
+    },
+    {
+     "hex": "#DC9689",
+     "rgb": [
+      220,
+      150,
+      137
+     ],
+     "share": 0.082
+    }
+   ],
+   "luminance": 0.36,
+   "contrast": 0.162,
+   "saturation": 0.086,
+   "warmth": 0.077,
+   "hue": 12,
+   "hue_concentration": 0.978,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#BB624D",
+     "rgb": [
+      187,
+      98,
+      77
+     ],
+     "share": 0.024
+    },
+    {
+     "hex": "#D27561",
+     "rgb": [
+      210,
+      117,
+      97
+     ],
+     "share": 0.014
+    },
+    {
+     "hex": "#9B4D3A",
+     "rgb": [
+      155,
+      77,
+      58
+     ],
+     "share": 0.013
+    }
+   ]
+  },
+  {
+   "file": "04-flowers-e7610ee9c4e2.jpg",
+   "src": "04-flowers-e7610ee9c4e2",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#5B7FAA",
+     "rgb": [
+      91,
+      127,
+      170
+     ],
+     "share": 0.478
+    },
+    {
+     "hex": "#6688B2",
+     "rgb": [
+      102,
+      136,
+      178
+     ],
+     "share": 0.271
+    },
+    {
+     "hex": "#57667C",
+     "rgb": [
+      87,
+      102,
+      124
+     ],
+     "share": 0.116
+    },
+    {
+     "hex": "#94A5BF",
+     "rgb": [
+      148,
+      165,
+      191
+     ],
+     "share": 0.076
+    },
+    {
+     "hex": "#383D44",
+     "rgb": [
+      56,
+      61,
+      68
+     ],
+     "share": 0.059
+    }
+   ],
+   "luminance": 0.474,
+   "contrast": 0.085,
+   "saturation": 0.265,
+   "warmth": -0.26,
+   "hue": 213,
+   "hue_concentration": 0.988,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "05-life-2dd0d7ed3b5e.jpg",
+   "src": "05-life-2dd0d7ed3b5e",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#426129",
+     "rgb": [
+      66,
+      97,
+      41
+     ],
+     "share": 0.255
+    },
+    {
+     "hex": "#253F1B",
+     "rgb": [
+      37,
+      63,
+      27
+     ],
+     "share": 0.25
+    },
+    {
+     "hex": "#0F1E0E",
+     "rgb": [
+      15,
+      30,
+      14
+     ],
+     "share": 0.237
+    },
+    {
+     "hex": "#6A8946",
+     "rgb": [
+      106,
+      137,
+      70
+     ],
+     "share": 0.184
+    },
+    {
+     "hex": "#A3C087",
+     "rgb": [
+      163,
+      192,
+      135
+     ],
+     "share": 0.074
+    }
+   ],
+   "luminance": 0.295,
+   "contrast": 0.179,
+   "saturation": 0.186,
+   "warmth": 0.071,
+   "hue": 95,
+   "hue_concentration": 0.922,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#597A34",
+     "rgb": [
+      89,
+      122,
+      52
+     ],
+     "share": 0.064
+    },
+    {
+     "hex": "#6E8C3A",
+     "rgb": [
+      110,
+      140,
+      58
+     ],
+     "share": 0.043
+    },
+    {
+     "hex": "#85A24C",
+     "rgb": [
+      133,
+      162,
+      76
+     ],
+     "share": 0.029
+    }
+   ]
+  },
+  {
+   "file": "05-life-80f14525e3d1.jpg",
+   "src": "05-life-80f14525e3d1",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0E1E10",
+     "rgb": [
+      14,
+      30,
+      16
+     ],
+     "share": 0.273
+    },
+    {
+     "hex": "#1E361F",
+     "rgb": [
+      30,
+      54,
+      31
+     ],
+     "share": 0.269
+    },
+    {
+     "hex": "#395435",
+     "rgb": [
+      57,
+      84,
+      53
+     ],
+     "share": 0.206
+    },
+    {
+     "hex": "#617954",
+     "rgb": [
+      97,
+      121,
+      84
+     ],
+     "share": 0.164
+    },
+    {
+     "hex": "#9BAE85",
+     "rgb": [
+      155,
+      174,
+      133
+     ],
+     "share": 0.089
+    }
+   ],
+   "luminance": 0.26,
+   "contrast": 0.172,
+   "saturation": 0.119,
+   "warmth": 0.016,
+   "hue": 110,
+   "hue_concentration": 0.895,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#61873C",
+     "rgb": [
+      97,
+      135,
+      60
+     ],
+     "share": 0.018
+    }
+   ]
+  },
+  {
+   "file": "05-life-a73a103545f9.jpg",
+   "src": "05-life-a73a103545f9",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0A0D07",
+     "rgb": [
+      10,
+      13,
+      7
+     ],
+     "share": 0.42
+    },
+    {
+     "hex": "#1B2016",
+     "rgb": [
+      27,
+      32,
+      22
+     ],
+     "share": 0.211
+    },
+    {
+     "hex": "#B2C5D6",
+     "rgb": [
+      178,
+      197,
+      214
+     ],
+     "share": 0.129
+    },
+    {
+     "hex": "#668696",
+     "rgb": [
+      102,
+      134,
+      150
+     ],
+     "share": 0.126
+    },
+    {
+     "hex": "#3A4948",
+     "rgb": [
+      58,
+      73,
+      72
+     ],
+     "share": 0.114
+    }
+   ],
+   "luminance": 0.237,
+   "contrast": 0.256,
+   "saturation": 0.075,
+   "warmth": -0.04,
+   "hue": 197,
+   "hue_concentration": 0.779,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#447796",
+     "rgb": [
+      68,
+      119,
+      150
+     ],
+     "share": 0.012
+    }
+   ]
+  },
+  {
+   "file": "05-life-d238e79a9d5f.jpg",
+   "src": "05-life-d238e79a9d5f",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#132A14",
+     "rgb": [
+      19,
+      42,
+      20
+     ],
+     "share": 0.328
+    },
+    {
+     "hex": "#345D24",
+     "rgb": [
+      52,
+      93,
+      36
+     ],
+     "share": 0.214
+    },
+    {
+     "hex": "#2F435A",
+     "rgb": [
+      47,
+      67,
+      90
+     ],
+     "share": 0.18
+    },
+    {
+     "hex": "#658476",
+     "rgb": [
+      101,
+      132,
+      118
+     ],
+     "share": 0.171
+    },
+    {
+     "hex": "#A2B7CB",
+     "rgb": [
+      162,
+      183,
+      203
+     ],
+     "share": 0.107
+    }
+   ],
+   "luminance": 0.309,
+   "contrast": 0.192,
+   "saturation": 0.178,
+   "warmth": -0.047,
+   "hue": 139,
+   "hue_concentration": 0.62,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#5A8B2C",
+     "rgb": [
+      90,
+      139,
+      44
+     ],
+     "share": 0.043
+    },
+    {
+     "hex": "#315681",
+     "rgb": [
+      49,
+      86,
+      129
+     ],
+     "share": 0.029
+    },
+    {
+     "hex": "#4A74A6",
+     "rgb": [
+      74,
+      116,
+      166
+     ],
+     "share": 0.018
+    }
+   ]
+  },
+  {
+   "file": "06-light-4ccf4a54f1da.jpg",
+   "src": "06-light-4ccf4a54f1da",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#060606",
+     "rgb": [
+      6,
+      6,
+      6
+     ],
+     "share": 0.632
+    },
+    {
+     "hex": "#0D0E0F",
+     "rgb": [
+      13,
+      14,
+      15
+     ],
+     "share": 0.153
+    },
+    {
+     "hex": "#252726",
+     "rgb": [
+      37,
+      39,
+      38
+     ],
+     "share": 0.105
+    },
+    {
+     "hex": "#635D59",
+     "rgb": [
+      99,
+      93,
+      89
+     ],
+     "share": 0.077
+    },
+    {
+     "hex": "#DED9C9",
+     "rgb": [
+      222,
+      217,
+      201
+     ],
+     "share": 0.032
+    }
+   ],
+   "luminance": 0.1,
+   "contrast": 0.173,
+   "saturation": 0.016,
+   "warmth": 0.004,
+   "hue": 38,
+   "hue_concentration": 0.56,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "06-light-68909419045a.jpg",
+   "src": "06-light-68909419045a",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0A0C0A",
+     "rgb": [
+      10,
+      12,
+      10
+     ],
+     "share": 0.378
+    },
+    {
+     "hex": "#1D2122",
+     "rgb": [
+      29,
+      33,
+      34
+     ],
+     "share": 0.239
+    },
+    {
+     "hex": "#121515",
+     "rgb": [
+      18,
+      21,
+      21
+     ],
+     "share": 0.216
+    },
+    {
+     "hex": "#2B3135",
+     "rgb": [
+      43,
+      49,
+      53
+     ],
+     "share": 0.125
+    },
+    {
+     "hex": "#8AB2D5",
+     "rgb": [
+      138,
+      178,
+      213
+     ],
+     "share": 0.043
+    }
+   ],
+   "luminance": 0.118,
+   "contrast": 0.131,
+   "saturation": 0.034,
+   "warmth": -0.025,
+   "hue": 203,
+   "hue_concentration": 0.719,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#4F8BC6",
+     "rgb": [
+      79,
+      139,
+      198
+     ],
+     "share": 0.015
+    }
+   ]
+  },
+  {
+   "file": "06-light-6d376a9f0ae0.jpg",
+   "src": "06-light-6d376a9f0ae0",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#030303",
+     "rgb": [
+      3,
+      3,
+      3
+     ],
+     "share": 0.481
+    },
+    {
+     "hex": "#070708",
+     "rgb": [
+      7,
+      7,
+      8
+     ],
+     "share": 0.374
+    },
+    {
+     "hex": "#61504E",
+     "rgb": [
+      97,
+      80,
+      78
+     ],
+     "share": 0.057
+    },
+    {
+     "hex": "#1C191A",
+     "rgb": [
+      28,
+      25,
+      26
+     ],
+     "share": 0.052
+    },
+    {
+     "hex": "#E0D2D3",
+     "rgb": [
+      224,
+      210,
+      211
+     ],
+     "share": 0.035
+    }
+   ],
+   "luminance": 0.072,
+   "contrast": 0.17,
+   "saturation": 0.01,
+   "warmth": 0.006,
+   "hue": 4,
+   "hue_concentration": 0.988,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "06-light-7ef62845156d.jpg",
+   "src": "06-light-7ef62845156d",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0D0F0F",
+     "rgb": [
+      13,
+      15,
+      15
+     ],
+     "share": 0.333
+    },
+    {
+     "hex": "#171A1B",
+     "rgb": [
+      23,
+      26,
+      27
+     ],
+     "share": 0.313
+    },
+    {
+     "hex": "#292E30",
+     "rgb": [
+      41,
+      46,
+      48
+     ],
+     "share": 0.229
+    },
+    {
+     "hex": "#464D5C",
+     "rgb": [
+      70,
+      77,
+      92
+     ],
+     "share": 0.081
+    },
+    {
+     "hex": "#95A6C1",
+     "rgb": [
+      149,
+      166,
+      193
+     ],
+     "share": 0.043
+    }
+   ],
+   "luminance": 0.148,
+   "contrast": 0.138,
+   "saturation": 0.034,
+   "warmth": -0.029,
+   "hue": 217,
+   "hue_concentration": 0.93,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#46609D",
+     "rgb": [
+      70,
+      96,
+      157
+     ],
+     "share": 0.01
+    }
+   ]
+  },
+  {
+   "file": "06-light-9760cf2fc8f0.jpg",
+   "src": "06-light-9760cf2fc8f0",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#251911",
+     "rgb": [
+      37,
+      25,
+      17
+     ],
+     "share": 0.252
+    },
+    {
+     "hex": "#64513D",
+     "rgb": [
+      100,
+      81,
+      61
+     ],
+     "share": 0.199
+    },
+    {
+     "hex": "#7C6954",
+     "rgb": [
+      124,
+      105,
+      84
+     ],
+     "share": 0.199
+    },
+    {
+     "hex": "#100A07",
+     "rgb": [
+      16,
+      10,
+      7
+     ],
+     "share": 0.195
+    },
+    {
+     "hex": "#423629",
+     "rgb": [
+      66,
+      54,
+      41
+     ],
+     "share": 0.155
+    }
+   ],
+   "luminance": 0.221,
+   "contrast": 0.143,
+   "saturation": 0.103,
+   "warmth": 0.103,
+   "hue": 31,
+   "hue_concentration": 0.999,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "06-light-b510a6053bcf.jpg",
+   "src": "06-light-b510a6053bcf",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0C0C0B",
+     "rgb": [
+      12,
+      12,
+      11
+     ],
+     "share": 0.403
+    },
+    {
+     "hex": "#1C1E1D",
+     "rgb": [
+      28,
+      30,
+      29
+     ],
+     "share": 0.238
+    },
+    {
+     "hex": "#383A38",
+     "rgb": [
+      56,
+      58,
+      56
+     ],
+     "share": 0.184
+    },
+    {
+     "hex": "#6A6561",
+     "rgb": [
+      106,
+      101,
+      97
+     ],
+     "share": 0.115
+    },
+    {
+     "hex": "#DAD3D2",
+     "rgb": [
+      218,
+      211,
+      210
+     ],
+     "share": 0.06
+    }
+   ],
+   "luminance": 0.188,
+   "contrast": 0.205,
+   "saturation": 0.022,
+   "warmth": 0.007,
+   "hue": 30,
+   "hue_concentration": 0.737,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "06-light-bbd1f97bc51e.jpg",
+   "src": "06-light-bbd1f97bc51e",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#37322F",
+     "rgb": [
+      55,
+      50,
+      47
+     ],
+     "share": 0.305
+    },
+    {
+     "hex": "#6F645A",
+     "rgb": [
+      111,
+      100,
+      90
+     ],
+     "share": 0.217
+    },
+    {
+     "hex": "#989089",
+     "rgb": [
+      152,
+      144,
+      137
+     ],
+     "share": 0.21
+    },
+    {
+     "hex": "#1A1817",
+     "rgb": [
+      26,
+      24,
+      23
+     ],
+     "share": 0.152
+    },
+    {
+     "hex": "#C7C6C3",
+     "rgb": [
+      199,
+      198,
+      195
+     ],
+     "share": 0.116
+    }
+   ],
+   "luminance": 0.373,
+   "contrast": 0.225,
+   "saturation": 0.054,
+   "warmth": 0.044,
+   "hue": 30,
+   "hue_concentration": 0.975,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "06-light-e876c83d8a31.jpg",
+   "src": "06-light-e876c83d8a31",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#282D35",
+     "rgb": [
+      40,
+      45,
+      53
+     ],
+     "share": 0.307
+    },
+    {
+     "hex": "#474751",
+     "rgb": [
+      71,
+      71,
+      81
+     ],
+     "share": 0.226
+    },
+    {
+     "hex": "#9F9C9B",
+     "rgb": [
+      159,
+      156,
+      155
+     ],
+     "share": 0.22
+    },
+    {
+     "hex": "#685E6E",
+     "rgb": [
+      104,
+      94,
+      110
+     ],
+     "share": 0.16
+    },
+    {
+     "hex": "#131414",
+     "rgb": [
+      19,
+      20,
+      20
+     ],
+     "share": 0.086
+    }
+   ],
+   "luminance": 0.32,
+   "contrast": 0.182,
+   "saturation": 0.047,
+   "warmth": -0.026,
+   "hue": 250,
+   "hue_concentration": 0.842,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "07-spaces-738dde04c38a.jpg",
+   "src": "07-spaces-738dde04c38a",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#3B3D43",
+     "rgb": [
+      59,
+      61,
+      67
+     ],
+     "share": 0.244
+    },
+    {
+     "hex": "#16171B",
+     "rgb": [
+      22,
+      23,
+      27
+     ],
+     "share": 0.23
+    },
+    {
+     "hex": "#AFCAE1",
+     "rgb": [
+      175,
+      202,
+      225
+     ],
+     "share": 0.207
+    },
+    {
+     "hex": "#8CA7BE",
+     "rgb": [
+      140,
+      167,
+      190
+     ],
+     "share": 0.161
+    },
+    {
+     "hex": "#676E77",
+     "rgb": [
+      103,
+      110,
+      119
+     ],
+     "share": 0.156
+    }
+   ],
+   "luminance": 0.411,
+   "contrast": 0.262,
+   "saturation": 0.101,
+   "warmth": -0.095,
+   "hue": 209,
+   "hue_concentration": 0.917,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "07-spaces-8806f34d14ea.jpg",
+   "src": "07-spaces-8806f34d14ea",
+   "w": 835,
+   "h": 1113,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#98A0A9",
+     "rgb": [
+      152,
+      160,
+      169
+     ],
+     "share": 0.278
+    },
+    {
+     "hex": "#646B54",
+     "rgb": [
+      100,
+      107,
+      84
+     ],
+     "share": 0.221
+    },
+    {
+     "hex": "#353F36",
+     "rgb": [
+      53,
+      63,
+      54
+     ],
+     "share": 0.211
+    },
+    {
+     "hex": "#B0B7C0",
+     "rgb": [
+      176,
+      183,
+      192
+     ],
+     "share": 0.153
+    },
+    {
+     "hex": "#80868B",
+     "rgb": [
+      128,
+      134,
+      139
+     ],
+     "share": 0.137
+    }
+   ],
+   "luminance": 0.491,
+   "contrast": 0.174,
+   "saturation": 0.071,
+   "warmth": -0.02,
+   "hue": 74,
+   "hue_concentration": 0.84,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "07-spaces-94bacfbf9066.jpg",
+   "src": "07-spaces-94bacfbf9066",
+   "w": 1027,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#BCD1DC",
+     "rgb": [
+      188,
+      209,
+      220
+     ],
+     "share": 0.239
+    },
+    {
+     "hex": "#9BB1BF",
+     "rgb": [
+      155,
+      177,
+      191
+     ],
+     "share": 0.233
+    },
+    {
+     "hex": "#5E5D59",
+     "rgb": [
+      94,
+      93,
+      89
+     ],
+     "share": 0.201
+    },
+    {
+     "hex": "#1A1A18",
+     "rgb": [
+      26,
+      26,
+      24
+     ],
+     "share": 0.193
+    },
+    {
+     "hex": "#848888",
+     "rgb": [
+      132,
+      136,
+      136
+     ],
+     "share": 0.135
+    }
+   ],
+   "luminance": 0.511,
+   "contrast": 0.254,
+   "saturation": 0.082,
+   "warmth": -0.059,
+   "hue": 205,
+   "hue_concentration": 1.0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "07-spaces-ac12802e0d9e.jpg",
+   "src": "07-spaces-ac12802e0d9e",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#816F67",
+     "rgb": [
+      129,
+      111,
+      103
+     ],
+     "share": 0.28
+    },
+    {
+     "hex": "#AC978E",
+     "rgb": [
+      172,
+      151,
+      142
+     ],
+     "share": 0.24
+    },
+    {
+     "hex": "#4693C1",
+     "rgb": [
+      70,
+      147,
+      193
+     ],
+     "share": 0.212
+    },
+    {
+     "hex": "#352D2B",
+     "rgb": [
+      53,
+      45,
+      43
+     ],
+     "share": 0.163
+    },
+    {
+     "hex": "#90B5CE",
+     "rgb": [
+      144,
+      181,
+      206
+     ],
+     "share": 0.106
+    }
+   ],
+   "luminance": 0.481,
+   "contrast": 0.161,
+   "saturation": 0.191,
+   "warmth": -0.063,
+   "hue": 205,
+   "hue_concentration": 0.521,
+   "night_guess": false,
+   "vivid_spots": [
+    {
+     "hex": "#4695C4",
+     "rgb": [
+      70,
+      149,
+      196
+     ],
+     "share": 0.1
+    },
+    {
+     "hex": "#3A8BBC",
+     "rgb": [
+      58,
+      139,
+      188
+     ],
+     "share": 0.071
+    },
+    {
+     "hex": "#5DA0C9",
+     "rgb": [
+      93,
+      160,
+      201
+     ],
+     "share": 0.027
+    }
+   ]
+  },
+  {
+   "file": "07-spaces-c3a7e7e5ef7d.jpg",
+   "src": "07-spaces-c3a7e7e5ef7d",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#4F698B",
+     "rgb": [
+      79,
+      105,
+      139
+     ],
+     "share": 0.272
+    },
+    {
+     "hex": "#8090A8",
+     "rgb": [
+      128,
+      144,
+      168
+     ],
+     "share": 0.243
+    },
+    {
+     "hex": "#294265",
+     "rgb": [
+      41,
+      66,
+      101
+     ],
+     "share": 0.223
+    },
+    {
+     "hex": "#0E1D36",
+     "rgb": [
+      14,
+      29,
+      54
+     ],
+     "share": 0.16
+    },
+    {
+     "hex": "#DADFE3",
+     "rgb": [
+      218,
+      223,
+      227
+     ],
+     "share": 0.1
+    }
+   ],
+   "luminance": 0.403,
+   "contrast": 0.224,
+   "saturation": 0.184,
+   "warmth": -0.183,
+   "hue": 215,
+   "hue_concentration": 0.999,
+   "night_guess": false,
+   "vivid_spots": [
+    {
+     "hex": "#234A80",
+     "rgb": [
+      35,
+      74,
+      128
+     ],
+     "share": 0.048
+    },
+    {
+     "hex": "#356099",
+     "rgb": [
+      53,
+      96,
+      153
+     ],
+     "share": 0.046
+    },
+    {
+     "hex": "#4F7EBE",
+     "rgb": [
+      79,
+      126,
+      190
+     ],
+     "share": 0.035
+    }
+   ]
+  },
+  {
+   "file": "07-spaces-e0f9f99cc23f.jpg",
+   "src": "07-spaces-e0f9f99cc23f",
+   "w": 1600,
+   "h": 1350,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#959197",
+     "rgb": [
+      149,
+      145,
+      151
+     ],
+     "share": 0.266
+    },
+    {
+     "hex": "#827F81",
+     "rgb": [
+      130,
+      127,
+      129
+     ],
+     "share": 0.24
+    },
+    {
+     "hex": "#A6A1AC",
+     "rgb": [
+      166,
+      161,
+      172
+     ],
+     "share": 0.223
+    },
+    {
+     "hex": "#C0BDC5",
+     "rgb": [
+      192,
+      189,
+      197
+     ],
+     "share": 0.194
+    },
+    {
+     "hex": "#67635D",
+     "rgb": [
+      103,
+      99,
+      93
+     ],
+     "share": 0.077
+    }
+   ],
+   "luminance": 0.592,
+   "contrast": 0.105,
+   "saturation": 0.028,
+   "warmth": -0.006,
+   "hue": null,
+   "hue_concentration": 0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "07-spaces-ef5028ae9c0c.jpg",
+   "src": "07-spaces-ef5028ae9c0c",
+   "w": 1190,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#432820",
+     "rgb": [
+      67,
+      40,
+      32
+     ],
+     "share": 0.397
+    },
+    {
+     "hex": "#B8B9BC",
+     "rgb": [
+      184,
+      185,
+      188
+     ],
+     "share": 0.173
+    },
+    {
+     "hex": "#818285",
+     "rgb": [
+      129,
+      130,
+      133
+     ],
+     "share": 0.168
+    },
+    {
+     "hex": "#634C41",
+     "rgb": [
+      99,
+      76,
+      65
+     ],
+     "share": 0.162
+    },
+    {
+     "hex": "#9E7356",
+     "rgb": [
+      158,
+      115,
+      86
+     ],
+     "share": 0.1
+    }
+   ],
+   "luminance": 0.391,
+   "contrast": 0.211,
+   "saturation": 0.132,
+   "warmth": 0.097,
+   "hue": 16,
+   "hue_concentration": 0.988,
+   "night_guess": false,
+   "vivid_spots": [
+    {
+     "hex": "#945B38",
+     "rgb": [
+      148,
+      91,
+      56
+     ],
+     "share": 0.031
+    },
+    {
+     "hex": "#804C33",
+     "rgb": [
+      128,
+      76,
+      51
+     ],
+     "share": 0.018
+    },
+    {
+     "hex": "#AC7648",
+     "rgb": [
+      172,
+      118,
+      72
+     ],
+     "share": 0.013
+    }
+   ]
+  },
+  {
+   "file": "07-spaces-fec6039f560c.jpg",
+   "src": "07-spaces-fec6039f560c",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#8C816E",
+     "rgb": [
+      140,
+      129,
+      110
+     ],
+     "share": 0.267
+    },
+    {
+     "hex": "#AEA697",
+     "rgb": [
+      174,
+      166,
+      151
+     ],
+     "share": 0.26
+    },
+    {
+     "hex": "#514C46",
+     "rgb": [
+      81,
+      76,
+      70
+     ],
+     "share": 0.228
+    },
+    {
+     "hex": "#DCDCD9",
+     "rgb": [
+      220,
+      220,
+      217
+     ],
+     "share": 0.132
+    },
+    {
+     "hex": "#1D1C1A",
+     "rgb": [
+      29,
+      28,
+      26
+     ],
+     "share": 0.114
+    }
+   ],
+   "luminance": 0.501,
+   "contrast": 0.229,
+   "saturation": 0.091,
+   "warmth": 0.066,
+   "hue": 35,
+   "hue_concentration": 0.886,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "08-everyday-37f8d8dc6818.jpg",
+   "src": "08-everyday-37f8d8dc6818",
+   "w": 1600,
+   "h": 901,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#030101",
+     "rgb": [
+      3,
+      1,
+      1
+     ],
+     "share": 0.476
+    },
+    {
+     "hex": "#462E10",
+     "rgb": [
+      70,
+      46,
+      16
+     ],
+     "share": 0.175
+    },
+    {
+     "hex": "#1F1107",
+     "rgb": [
+      31,
+      17,
+      7
+     ],
+     "share": 0.143
+    },
+    {
+     "hex": "#D3B183",
+     "rgb": [
+      211,
+      177,
+      131
+     ],
+     "share": 0.132
+    },
+    {
+     "hex": "#915C26",
+     "rgb": [
+      145,
+      92,
+      38
+     ],
+     "share": 0.074
+    }
+   ],
+   "luminance": 0.18,
+   "contrast": 0.246,
+   "saturation": 0.136,
+   "warmth": 0.134,
+   "hue": 32,
+   "hue_concentration": 0.989,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#F4B95E",
+     "rgb": [
+      244,
+      185,
+      94
+     ],
+     "share": 0.045
+    },
+    {
+     "hex": "#954D0D",
+     "rgb": [
+      149,
+      77,
+      13
+     ],
+     "share": 0.042
+    },
+    {
+     "hex": "#D48931",
+     "rgb": [
+      212,
+      137,
+      49
+     ],
+     "share": 0.036
+    }
+   ]
+  },
+  {
+   "file": "08-everyday-39a951535581.jpg",
+   "src": "08-everyday-39a951535581",
+   "w": 1600,
+   "h": 901,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#020203",
+     "rgb": [
+      2,
+      2,
+      3
+     ],
+     "share": 0.496
+    },
+    {
+     "hex": "#162122",
+     "rgb": [
+      22,
+      33,
+      34
+     ],
+     "share": 0.199
+    },
+    {
+     "hex": "#2C4646",
+     "rgb": [
+      44,
+      70,
+      70
+     ],
+     "share": 0.186
+    },
+    {
+     "hex": "#938B67",
+     "rgb": [
+      147,
+      139,
+      103
+     ],
+     "share": 0.075
+    },
+    {
+     "hex": "#0397AE",
+     "rgb": [
+      3,
+      151,
+      174
+     ],
+     "share": 0.043
+    }
+   ],
+   "luminance": 0.133,
+   "contrast": 0.168,
+   "saturation": 0.095,
+   "warmth": -0.046,
+   "hue": 178,
+   "hue_concentration": 0.598,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#02A1B6",
+     "rgb": [
+      2,
+      161,
+      182
+     ],
+     "share": 0.034
+    },
+    {
+     "hex": "#95701A",
+     "rgb": [
+      149,
+      112,
+      26
+     ],
+     "share": 0.025
+    },
+    {
+     "hex": "#066B88",
+     "rgb": [
+      6,
+      107,
+      136
+     ],
+     "share": 0.013
+    }
+   ]
+  },
+  {
+   "file": "08-everyday-5065a77ddca9.jpg",
+   "src": "08-everyday-5065a77ddca9",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#16160C",
+     "rgb": [
+      22,
+      22,
+      12
+     ],
+     "share": 0.451
+    },
+    {
+     "hex": "#322517",
+     "rgb": [
+      50,
+      37,
+      23
+     ],
+     "share": 0.206
+    },
+    {
+     "hex": "#E3DEDF",
+     "rgb": [
+      227,
+      222,
+      223
+     ],
+     "share": 0.142
+    },
+    {
+     "hex": "#574A3F",
+     "rgb": [
+      87,
+      74,
+      63
+     ],
+     "share": 0.105
+    },
+    {
+     "hex": "#948E89",
+     "rgb": [
+      148,
+      142,
+      137
+     ],
+     "share": 0.097
+    }
+   ],
+   "luminance": 0.284,
+   "contrast": 0.286,
+   "saturation": 0.06,
+   "warmth": 0.057,
+   "hue": 20,
+   "hue_concentration": 0.984,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#832D0D",
+     "rgb": [
+      131,
+      45,
+      13
+     ],
+     "share": 0.011
+    }
+   ]
+  },
+  {
+   "file": "08-everyday-e361dd396933.jpg",
+   "src": "08-everyday-e361dd396933",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#121910",
+     "rgb": [
+      18,
+      25,
+      16
+     ],
+     "share": 0.311
+    },
+    {
+     "hex": "#232A1D",
+     "rgb": [
+      35,
+      42,
+      29
+     ],
+     "share": 0.286
+    },
+    {
+     "hex": "#414335",
+     "rgb": [
+      65,
+      67,
+      53
+     ],
+     "share": 0.213
+    },
+    {
+     "hex": "#75665D",
+     "rgb": [
+      117,
+      102,
+      93
+     ],
+     "share": 0.116
+    },
+    {
+     "hex": "#B2ACAD",
+     "rgb": [
+      178,
+      172,
+      173
+     ],
+     "share": 0.075
+    }
+   ],
+   "luminance": 0.228,
+   "contrast": 0.173,
+   "saturation": 0.069,
+   "warmth": 0.032,
+   "hue": 57,
+   "hue_concentration": 0.68,
+   "night_guess": true,
+   "vivid_spots": [
+    {
+     "hex": "#903A1F",
+     "rgb": [
+      144,
+      58,
+      31
+     ],
+     "share": 0.014
+    },
+    {
+     "hex": "#C55542",
+     "rgb": [
+      197,
+      85,
+      66
+     ],
+     "share": 0.01
+    }
+   ]
+  },
+  {
+   "file": "09-solitude-0edc37313386.jpg",
+   "src": "09-solitude-0edc37313386",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#DBDFE6",
+     "rgb": [
+      219,
+      223,
+      230
+     ],
+     "share": 0.34
+    },
+    {
+     "hex": "#507281",
+     "rgb": [
+      80,
+      114,
+      129
+     ],
+     "share": 0.256
+    },
+    {
+     "hex": "#7D97A4",
+     "rgb": [
+      125,
+      151,
+      164
+     ],
+     "share": 0.194
+    },
+    {
+     "hex": "#ABB9C4",
+     "rgb": [
+      171,
+      185,
+      196
+     ],
+     "share": 0.11
+    },
+    {
+     "hex": "#323431",
+     "rgb": [
+      50,
+      52,
+      49
+     ],
+     "share": 0.1
+    }
+   ],
+   "luminance": 0.608,
+   "contrast": 0.232,
+   "saturation": 0.116,
+   "warmth": -0.105,
+   "hue": 199,
+   "hue_concentration": 0.991,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "09-solitude-32b83cb7b7bc.jpg",
+   "src": "09-solitude-32b83cb7b7bc",
+   "w": 1600,
+   "h": 901,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#434244",
+     "rgb": [
+      67,
+      66,
+      68
+     ],
+     "share": 0.24
+    },
+    {
+     "hex": "#908178",
+     "rgb": [
+      144,
+      129,
+      120
+     ],
+     "share": 0.218
+    },
+    {
+     "hex": "#636568",
+     "rgb": [
+      99,
+      101,
+      104
+     ],
+     "share": 0.217
+    },
+    {
+     "hex": "#212021",
+     "rgb": [
+      33,
+      32,
+      33
+     ],
+     "share": 0.167
+    },
+    {
+     "hex": "#A5A5A9",
+     "rgb": [
+      165,
+      165,
+      169
+     ],
+     "share": 0.158
+    }
+   ],
+   "luminance": 0.385,
+   "contrast": 0.178,
+   "saturation": 0.079,
+   "warmth": 0.014,
+   "hue": 20,
+   "hue_concentration": 0.311,
+   "night_guess": false,
+   "vivid_spots": [
+    {
+     "hex": "#2475A1",
+     "rgb": [
+      36,
+      117,
+      161
+     ],
+     "share": 0.01
+    }
+   ]
+  },
+  {
+   "file": "09-solitude-61f12e0288fe.jpg",
+   "src": "09-solitude-61f12e0288fe",
+   "w": 901,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#353637",
+     "rgb": [
+      53,
+      54,
+      55
+     ],
+     "share": 0.245
+    },
+    {
+     "hex": "#191B1B",
+     "rgb": [
+      25,
+      27,
+      27
+     ],
+     "share": 0.23
+    },
+    {
+     "hex": "#595656",
+     "rgb": [
+      89,
+      86,
+      86
+     ],
+     "share": 0.201
+    },
+    {
+     "hex": "#837B79",
+     "rgb": [
+      131,
+      123,
+      121
+     ],
+     "share": 0.196
+    },
+    {
+     "hex": "#ABA9AA",
+     "rgb": [
+      171,
+      169,
+      170
+     ],
+     "share": 0.128
+    }
+   ],
+   "luminance": 0.327,
+   "contrast": 0.192,
+   "saturation": 0.045,
+   "warmth": 0.006,
+   "hue": 20,
+   "hue_concentration": 0.716,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "09-solitude-75015a431b0d.jpg",
+   "src": "09-solitude-75015a431b0d",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#9D8881",
+     "rgb": [
+      157,
+      136,
+      129
+     ],
+     "share": 0.285
+    },
+    {
+     "hex": "#2A2421",
+     "rgb": [
+      42,
+      36,
+      33
+     ],
+     "share": 0.276
+    },
+    {
+     "hex": "#817572",
+     "rgb": [
+      129,
+      117,
+      114
+     ],
+     "share": 0.248
+    },
+    {
+     "hex": "#6A6261",
+     "rgb": [
+      106,
+      98,
+      97
+     ],
+     "share": 0.138
+    },
+    {
+     "hex": "#453F3E",
+     "rgb": [
+      69,
+      63,
+      62
+     ],
+     "share": 0.053
+    }
+   ],
+   "luminance": 0.382,
+   "contrast": 0.165,
+   "saturation": 0.061,
+   "warmth": 0.061,
+   "hue": 18,
+   "hue_concentration": 0.999,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "09-solitude-7adb5ebb6e72.jpg",
+   "src": "09-solitude-7adb5ebb6e72",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#0D0D0E",
+     "rgb": [
+      13,
+      13,
+      14
+     ],
+     "share": 0.284
+    },
+    {
+     "hex": "#252426",
+     "rgb": [
+      37,
+      36,
+      38
+     ],
+     "share": 0.261
+    },
+    {
+     "hex": "#434344",
+     "rgb": [
+      67,
+      67,
+      68
+     ],
+     "share": 0.236
+    },
+    {
+     "hex": "#697078",
+     "rgb": [
+      105,
+      112,
+      120
+     ],
+     "share": 0.171
+    },
+    {
+     "hex": "#C4C9CF",
+     "rgb": [
+      196,
+      201,
+      207
+     ],
+     "share": 0.048
+    }
+   ],
+   "luminance": 0.23,
+   "contrast": 0.189,
+   "saturation": 0.043,
+   "warmth": -0.016,
+   "hue": 211,
+   "hue_concentration": 0.207,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "09-solitude-b06dcb3eb7f1.jpg",
+   "src": "09-solitude-b06dcb3eb7f1",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#B8C4CD",
+     "rgb": [
+      184,
+      196,
+      205
+     ],
+     "share": 0.3
+    },
+    {
+     "hex": "#A8B6BF",
+     "rgb": [
+      168,
+      182,
+      191
+     ],
+     "share": 0.281
+    },
+    {
+     "hex": "#161718",
+     "rgb": [
+      22,
+      23,
+      24
+     ],
+     "share": 0.219
+    },
+    {
+     "hex": "#434546",
+     "rgb": [
+      67,
+      69,
+      70
+     ],
+     "share": 0.121
+    },
+    {
+     "hex": "#8E9BA5",
+     "rgb": [
+      142,
+      155,
+      165
+     ],
+     "share": 0.079
+    }
+   ],
+   "luminance": 0.523,
+   "contrast": 0.276,
+   "saturation": 0.061,
+   "warmth": -0.06,
+   "hue": null,
+   "hue_concentration": 0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "09-solitude-ede2eade351a.jpg",
+   "src": "09-solitude-ede2eade351a",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#212020",
+     "rgb": [
+      33,
+      32,
+      32
+     ],
+     "share": 0.234
+    },
+    {
+     "hex": "#584F46",
+     "rgb": [
+      88,
+      79,
+      70
+     ],
+     "share": 0.228
+    },
+    {
+     "hex": "#847871",
+     "rgb": [
+      132,
+      120,
+      113
+     ],
+     "share": 0.201
+    },
+    {
+     "hex": "#EEE5DE",
+     "rgb": [
+      238,
+      229,
+      222
+     ],
+     "share": 0.193
+    },
+    {
+     "hex": "#B8AAA2",
+     "rgb": [
+      184,
+      170,
+      162
+     ],
+     "share": 0.145
+    }
+   ],
+   "luminance": 0.473,
+   "contrast": 0.28,
+   "saturation": 0.059,
+   "warmth": 0.056,
+   "hue": 36,
+   "hue_concentration": 0.994,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-111c38afc8c5.jpg",
+   "src": "10-together-111c38afc8c5",
+   "w": 1067,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#DFE7F8",
+     "rgb": [
+      223,
+      231,
+      248
+     ],
+     "share": 0.382
+    },
+    {
+     "hex": "#3C4457",
+     "rgb": [
+      60,
+      68,
+      87
+     ],
+     "share": 0.256
+    },
+    {
+     "hex": "#1C1E25",
+     "rgb": [
+      28,
+      30,
+      37
+     ],
+     "share": 0.142
+    },
+    {
+     "hex": "#7C8192",
+     "rgb": [
+      124,
+      129,
+      146
+     ],
+     "share": 0.115
+    },
+    {
+     "hex": "#B5B8C6",
+     "rgb": [
+      181,
+      184,
+      198
+     ],
+     "share": 0.104
+    }
+   ],
+   "luminance": 0.563,
+   "contrast": 0.318,
+   "saturation": 0.091,
+   "warmth": -0.088,
+   "hue": 222,
+   "hue_concentration": 1.0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-31d953d268ef.jpg",
+   "src": "10-together-31d953d268ef",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#A0948D",
+     "rgb": [
+      160,
+      148,
+      141
+     ],
+     "share": 0.249
+    },
+    {
+     "hex": "#40322A",
+     "rgb": [
+      64,
+      50,
+      42
+     ],
+     "share": 0.24
+    },
+    {
+     "hex": "#6D6E6E",
+     "rgb": [
+      109,
+      110,
+      110
+     ],
+     "share": 0.209
+    },
+    {
+     "hex": "#4B3E35",
+     "rgb": [
+      75,
+      62,
+      53
+     ],
+     "share": 0.154
+    },
+    {
+     "hex": "#847F7C",
+     "rgb": [
+      132,
+      127,
+      124
+     ],
+     "share": 0.149
+    }
+   ],
+   "luminance": 0.401,
+   "contrast": 0.153,
+   "saturation": 0.061,
+   "warmth": 0.055,
+   "hue": 24,
+   "hue_concentration": 1.0,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-38b3370610c1.jpg",
+   "src": "10-together-38b3370610c1",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#E8E6E4",
+     "rgb": [
+      232,
+      230,
+      228
+     ],
+     "share": 0.432
+    },
+    {
+     "hex": "#161614",
+     "rgb": [
+      22,
+      22,
+      20
+     ],
+     "share": 0.227
+    },
+    {
+     "hex": "#D5D5D3",
+     "rgb": [
+      213,
+      213,
+      211
+     ],
+     "share": 0.195
+    },
+    {
+     "hex": "#3C3634",
+     "rgb": [
+      60,
+      54,
+      52
+     ],
+     "share": 0.122
+    },
+    {
+     "hex": "#949493",
+     "rgb": [
+      148,
+      148,
+      147
+     ],
+     "share": 0.025
+    }
+   ],
+   "luminance": 0.611,
+   "contrast": 0.36,
+   "saturation": 0.016,
+   "warmth": 0.014,
+   "hue": 25,
+   "hue_concentration": 0.996,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-6203ead140cd.jpg",
+   "src": "10-together-6203ead140cd",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#3E3630",
+     "rgb": [
+      62,
+      54,
+      48
+     ],
+     "share": 0.27
+    },
+    {
+     "hex": "#6E6359",
+     "rgb": [
+      110,
+      99,
+      89
+     ],
+     "share": 0.228
+    },
+    {
+     "hex": "#DAD0C3",
+     "rgb": [
+      218,
+      208,
+      195
+     ],
+     "share": 0.202
+    },
+    {
+     "hex": "#141211",
+     "rgb": [
+      20,
+      18,
+      17
+     ],
+     "share": 0.152
+    },
+    {
+     "hex": "#94877C",
+     "rgb": [
+      148,
+      135,
+      124
+     ],
+     "share": 0.148
+    }
+   ],
+   "luminance": 0.407,
+   "contrast": 0.259,
+   "saturation": 0.071,
+   "warmth": 0.067,
+   "hue": 23,
+   "hue_concentration": 0.982,
+   "night_guess": false,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-7d79a30bffa1.jpg",
+   "src": "10-together-7d79a30bffa1",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#5D675F",
+     "rgb": [
+      93,
+      103,
+      95
+     ],
+     "share": 0.286
+    },
+    {
+     "hex": "#0F1516",
+     "rgb": [
+      15,
+      21,
+      22
+     ],
+     "share": 0.199
+    },
+    {
+     "hex": "#2C2E2D",
+     "rgb": [
+      44,
+      46,
+      45
+     ],
+     "share": 0.197
+    },
+    {
+     "hex": "#484A47",
+     "rgb": [
+      72,
+      74,
+      71
+     ],
+     "share": 0.197
+    },
+    {
+     "hex": "#788377",
+     "rgb": [
+      120,
+      131,
+      119
+     ],
+     "share": 0.121
+    }
+   ],
+   "luminance": 0.277,
+   "contrast": 0.144,
+   "saturation": 0.038,
+   "warmth": -0.008,
+   "hue": 19,
+   "hue_concentration": 0.833,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-cb2f0cfb47c3.jpg",
+   "src": "10-together-cb2f0cfb47c3",
+   "w": 1066,
+   "h": 1600,
+   "orientation": "portrait",
+   "palette": [
+    {
+     "hex": "#0A0D11",
+     "rgb": [
+      10,
+      13,
+      17
+     ],
+     "share": 0.429
+    },
+    {
+     "hex": "#D0C3B7",
+     "rgb": [
+      208,
+      195,
+      183
+     ],
+     "share": 0.192
+    },
+    {
+     "hex": "#A6ACB4",
+     "rgb": [
+      166,
+      172,
+      180
+     ],
+     "share": 0.173
+    },
+    {
+     "hex": "#4D4D4E",
+     "rgb": [
+      77,
+      77,
+      78
+     ],
+     "share": 0.115
+    },
+    {
+     "hex": "#343437",
+     "rgb": [
+      52,
+      52,
+      55
+     ],
+     "share": 0.091
+    }
+   ],
+   "luminance": 0.341,
+   "contrast": 0.307,
+   "saturation": 0.052,
+   "warmth": -0.004,
+   "hue": 29,
+   "hue_concentration": 0.635,
+   "night_guess": true,
+   "vivid_spots": []
+  },
+  {
+   "file": "10-together-cc1a9666a3b8.jpg",
+   "src": "10-together-cc1a9666a3b8",
+   "w": 1600,
+   "h": 1067,
+   "orientation": "landscape",
+   "palette": [
+    {
+     "hex": "#121D1A",
+     "rgb": [
+      18,
+      29,
+      26
+     ],
+     "share": 0.305
+    },
+    {
+     "hex": "#92B3C6",
+     "rgb": [
+      146,
+      179,
+      198
+     ],
+     "share": 0.195
+    },
+    {
+     "hex": "#708FA1",
+     "rgb": [
+      112,
+      143,
+      161
+     ],
+     "share": 0.192
+    },
+    {
+     "hex": "#2A3B37",
+     "rgb": [
+      42,
+      59,
+      55
+     ],
+     "share": 0.187
+    },
+    {
+     "hex": "#555E5E",
+     "rgb": [
+      85,
+      94,
+      94
+     ],
+     "share": 0.122
+    }
+   ],
+   "luminance": 0.347,
+   "contrast": 0.226,
+   "saturation": 0.11,
+   "warmth": -0.1,
+   "hue": 191,
+   "hue_concentration": 0.958,
+   "night_guess": true,
+   "vivid_spots": []
+  }
+ ]
+}

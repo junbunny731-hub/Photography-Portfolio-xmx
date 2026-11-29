@@ -1,0 +1,91 @@
+status: draft-awaiting-style-and-sound
+trip: "把一顿饭，慢慢过成一个夜晚" # 用户已确认
+place: "未确认；不推断拍摄地点与日期"
+hero:
+  word: AFTERHOURS # 用户已确认；模板将以 AFTER HOURS 换行以保持点阵可读
+  sub: "餐桌与微醺 / 8 帧"
+  line: "旧墙 · 围坐 · 杯光" # 来自总览图的可见题材，待确认
+evidence:
+  source: .dna/dna-seed.json
+  count: 8
+  tone: mid
+  contrast: normal
+  chroma: moderate
+  temperature: warm
+  hue_spread: mixed
+  night_share_guess: 0.5 # 仅代表脚本的亮度判断，不能确认实际拍摄时间
+  portrait_share: 1.0
+  observations:
+    - "01：旧绿门、木凳、墙上照片与红色挂饰；室内环境"
+    - "02–05：同一张木桌、餐食、陶器与对面的人；近距离俯拍"
+    - "06–08：旧绿墙前的杯子，木台面与透光饮品；平视近景"
+    - "全部为竖幅数码照片；光线偏暗而暖，没有可核实的地名与日期"
+chapters: # 用户已确认「围坐」01–05、「微醺」06–08
+  - en: Gather
+    zh: 围坐
+    mood: "亲近、落座"
+    line: "我把这一晚，留在你对面的座位上。"
+    photos: [1, 2, 3, 4, 5]
+    evidence: "01 的室内建立场景，02–05 的同桌食物与对面的人构成连续叙事；8 张照片按 skill 分为 2 章"
+    ambient: "低通室内底噪与温暖电钢，缓慢和弦"
+    voice: keys
+  - en: Linger
+    zh: 微醺
+    mood: "停留、余温"
+    line: "我再坐一会儿，等杯里的光慢下来。"
+    photos: [6, 7, 8]
+    evidence: "06–08 都是旧绿墙前的饮品；从餐桌过渡到杯光，由暖褐色到蓝绿色"
+    ambient: "缓慢持续音与稀疏玻璃感短音"
+    voice: bell
+directions:
+  A:
+    name: "旧墙与杯光"
+    color:
+      paper: "#121211" # 分析脚本 paper_dark_option；暗部照片占比 .5，保留杯中亮部
+      ink: "#FFFBF6" # 分析脚本 ink_on_dark_option；呼应暖木桌与浅色陶器
+      accent: "#237B9A" # 08 的 vivid_spots、accent_candidates[1]；旧墙蓝青色，色相 196°，不偏移
+      on_accent: "#FFFBF6" # 与 accent 对比度约 4.6:1
+    type:
+      display: Fraunces
+      weight: 800
+      stretch: normal
+      case: mixed
+      cjk: Noto Serif SC
+      why: "01 的旧物与木凳、02–05 的陶器和木纹、06–08 的玻璃曲线；衬线弧度与这种柔和的旧物质感呼应"
+    motion: {character: 柔软, drift: 0.0018, follow: 0.05, spring: 0.035, damp: 0.88, repel: 75, gather: 1200, develop: 1700}
+    motion_evidence: "近距离围坐与静物，柔软而缓慢；采用 style-dna.md 柔软参数组"
+    texture:
+      dots: circle # 杯口、盘子与气泡的圆形母题
+      styles: [orig, ink, dot, block] # 墨色效果用新强调色，网点呼应杯中细碎反光；色块保留照片调色板
+    sound:
+      scale: [0, 2, 4, 7, 9] # 地点未知，sound.md 推荐的无明确地域大调五声；饭桌的平和情绪
+      base: 57 # 低光室内的温暖、下沉
+      presence: 0.6 # 推荐值，待确认
+      instruments: [keys, bell] # 饭桌为电钢，杯子为玻璃感短钟；分别对应室内与透明材质
+    differences_from_example: [深纸, 蓝青强调色, 衬线字体, 柔软动效, 大调五声, 电钢主导]
+  B:
+    name: "餐桌上的红印"
+    color:
+      paper: "#FFFBF6" # 分析脚本 paper_light；02–05 桌面明亮且暖色，选择餐桌作为主叙事
+      ink: "#121211" # 分析脚本 ink
+      accent: "#C94245" # 04 右侧红色桌面物品，accent_candidates[0]；01 红色挂饰呼应，色相 359°，不偏移
+      on_accent: "#FFFBF6"
+    type:
+      display: Space Mono
+      weight: 700
+      stretch: normal
+      case: upper
+      cjk: Noto Sans SC
+      why: "01 的墙上相框与旧式室内记忆，02–05 重复餐具像一组餐桌记录；等宽字将这组照片处理成一份私人小档案"
+    motion: {character: 柔软, drift: 0.0018, follow: 0.05, spring: 0.035, damp: 0.88, repel: 75, gather: 1200, develop: 1700}
+    motion_evidence: "人物与杯子基本静止，延续轻缓停留；不以版式反差改变照片的安静性格"
+    texture:
+      dots: glyph # 私人档案的文字母题；是旋钮调整，不计入部件替换
+      styles: [orig, ascii, ink, block] # 字符显影呼应等宽字体；红墨来自 04，色块保留
+    sound:
+      scale: [0, 3, 5, 7, 10] # sound.md 夜色情绪小调五声；来自 06–08 的低光静物
+      base: 57
+      presence: 0.6 # 推荐值，待确认
+      instruments: [keys, wood] # 木琴呼应木桌，电钢呼应低光室内
+    differences_from_example: [红而非橙的强调色, 等宽字体, 柔软动效, 字符粒子, ASCII效果, 小调五声]
+swaps: [] # 不替换主要部件；8 张照片用循环填满照片环

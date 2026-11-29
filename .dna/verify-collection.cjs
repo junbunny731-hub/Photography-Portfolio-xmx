@@ -1,0 +1,78 @@
+const {chromium}=require('C:/Users/Melo_on/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('node:fs'),path=require('node:path');
+const out=path.join(__dirname,'../.qa'),manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'collection-manifest.json'),'utf8'));
+let browser;
+(async()=>{
+ browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();
+ const results=[],errors=[],requests=[];
+ const watch=p=>{p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.url().startsWith('http://127.0.0.1:8765/')&&r.status()>=400)requests.push({url:r.url(),status:r.status()})})};
+ watch(page);
+ const check=(name,pass,detail)=>{results.push({name,pass:!!pass,detail});console.log((pass?'PASS ':'FAIL ')+name+' '+JSON.stringify(detail??''))};
+ await page.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await page.waitForTimeout(3500);
+ const data=await page.evaluate(()=>({title:document.title,chapters:CHAPTERS.map(c=>({zh:c.zh,count:c.photos.length})),tiles:TILES.filter(t=>!t.text).map(t=>t.p.src)}));
+ check('all original folders and 59 unique photos',JSON.stringify(data.chapters)===JSON.stringify(manifest.map(c=>({zh:c.zh,count:c.photos.length})))&&new Set(data.tiles).size===59,data);
+ check('no trial text',await page.evaluate(()=>!document.documentElement.innerHTML.includes('AFTERHOURS')&&!document.body.innerText.includes('微醺')));
+ await page.screenshot({path:path.join(out,'collection-home.png')});
+ const before=await page.evaluate(()=>ring.u);await page.waitForTimeout(400);
+ check('home ring moves',await page.evaluate(v=>Math.abs(ring.u-v)>.001,before));
+ const tile=await page.evaluate(()=>[...document.querySelectorAll('.tile:not(.text)')].map(e=>e.getBoundingClientRect()).find(r=>r.x>20&&r.y>80&&r.right<innerWidth-20&&r.bottom<innerHeight-20));
+ await page.mouse.move(tile.x+tile.width/2,tile.y+tile.height/2);await page.waitForTimeout(500);
+ check('photo-colored chapter particles',await page.evaluate(()=>P.tinted&&P.key>0));
+ await page.locator('#categoryNames').click();
+ check('category directory opens',await page.evaluate(()=>document.querySelector('#categoryIndex').open));
+ await page.screenshot({path:path.join(out,'collection-directory.png')});
+ check('directory contains ten exact names and counts',await page.locator('.category-entry').count()===10,await page.locator('.category-entry').allTextContents());
+ await page.keyboard.press('Escape');check('escape closes directory',await page.evaluate(()=>!document.querySelector('#categoryIndex').open));
+ for(let ci=0;ci<manifest.length;ci++){
+   await page.locator('#openCategories').click();await page.locator('.category-entry').nth(ci).click();
+   await page.waitForFunction(ci=>route.view==='chapter'&&route.ci===ci&&!busy,ci);await page.waitForTimeout(250);
+   const chapter=await page.evaluate(async()=>{
+     await Promise.all(CH.figs.map(f=>f.img.decode()));
+     return {name:CHAPTERS[route.ci].zh,count:CH.figs.length,valid:CH.figs.every((f,i)=>f.img.naturalWidth===CHAPTERS[route.ci].photos[i].w&&f.img.naturalHeight===CHAPTERS[route.ci].photos[i].h),ratios:CH.figs.every((f,i)=>{const p=CHAPTERS[route.ci].photos[i],r=f.pic?.getBoundingClientRect()||f.el.querySelector('.pic').getBoundingClientRect();return Math.abs(r.width/r.height-p.w/p.h)<.015})};
+   });
+   check('category '+manifest[ci].zh+' photos and proportions',chapter.count===manifest[ci].photos.length&&chapter.valid&&chapter.ratios,chapter);
+   const styles=await page.evaluate(async()=>{
+     const r=[];for(const s of STYLES){await setStyle(s.id,false);r.push({id:s.id,rendered:s.id==='orig'||CH.figs.every(f=>f.el.classList.contains('styled')),palette:s.id==='block'?CH.figs.every(f=>f.el.querySelector('.pal').children.length===5):true})};await setStyle('orig',false);return r;
+   });
+   check('category '+manifest[ci].zh+' four styles',styles.every(s=>s.rendered&&s.palette),styles);
+   if(ci===2||ci===6)await page.screenshot({path:path.join(out,ci===2?'collection-aurora.png':'collection-spaces.png')});
+ }
+ await page.locator('.fig .pic').first().focus();await page.keyboard.press('Enter');await page.waitForFunction(()=>LB.phase==='shown');
+ check('keyboard opens last category photo',await page.evaluate(()=>LB.open&&LB.ci===9));
+ await page.keyboard.press('Shift+Tab');check('modal focus stays inside',await page.evaluate(()=>lb.contains(document.activeElement)));
+ await page.keyboard.press('ArrowRight');await page.waitForFunction(()=>LB.phase==='shown'&&LB.i===1);
+ await page.keyboard.press('4');await page.waitForFunction(()=>LB.phase==='shown'&&FX.style==='block'&&!FX.busy);
+ check('viewer switches photo and style',await page.evaluate(()=>LB.i===1&&FX.style==='block'));
+ const r=await page.evaluate(()=>LB.rect);await page.mouse.move(r.x+r.w/2,r.y+r.h/2);await page.waitForTimeout(200);
+ for(let i=0;i<24;i++)await page.mouse.wheel(0,-100);await page.waitForTimeout(400);
+ check('pixel loupe and color sample',await page.evaluate(()=>LP.on&&LP.hex&&LP.z*LB.rect.w/LB.item.W>=2.5));
+ await page.keyboard.press('Escape');await page.waitForFunction(()=>!LB.open);
+ check('escape closes viewer',await page.evaluate(()=>!LB.open));
+ await page.goto('http://127.0.0.1:8765/#/ch/7/9/view',{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>LB.phase==='shown');
+ check('deep link to ninth photo of seventh category',await page.evaluate(()=>LB.ci===6&&LB.i===8));
+ await page.screenshot({path:path.join(out,'collection-view.png')});
+ await page.mouse.click(5,100);await page.waitForFunction(()=>!LB.open);check('blank area closes viewer',await page.evaluate(()=>!LB.open));
+ const mobileContext=await browser.newContext({viewport:{width:375,height:812},isMobile:true,hasTouch:true}),mobile=await mobileContext.newPage();watch(mobile);
+ await mobile.goto('http://127.0.0.1:8765/',{waitUntil:'domcontentloaded'});await mobile.waitForTimeout(1800);
+ await mobile.screenshot({path:path.join(out,'collection-mobile-home.png')});
+ check('375px home has no horizontal overflow',await mobile.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await mobile.locator('#openCategories').tap();
+ check('mobile directory opens and fits',await mobile.evaluate(()=>{const d=document.querySelector('#categoryIndex'),r=d.getBoundingClientRect();return d.open&&r.left>=0&&r.right<=innerWidth&&d.querySelectorAll('a').length===10}));
+ await mobile.screenshot({path:path.join(out,'collection-mobile-directory.png')});
+ await mobile.locator('.category-entry').nth(8).tap();await mobile.waitForFunction(()=>route.ci===8&&!busy);
+ check('mobile directory chooses exact folder',await mobile.evaluate(()=>CHAPTERS[route.ci].zh==='一人'&&CH.figs.length===7));
+ await mobile.goto('http://127.0.0.1:8765/#/ch/3/1/view',{waitUntil:'domcontentloaded'});await mobile.bringToFront();await mobile.waitForFunction(()=>LB.phase==='shown');
+ await mobile.screenshot({path:path.join(out,'collection-mobile-view.png')});
+ check('mobile viewer uses bottom drawer',await mobile.evaluate(()=>document.querySelector('.lb-side').getBoundingClientRect().width===innerWidth));
+ const touch=await mobile.evaluate(()=>({x:LB.rect.x+LB.rect.w/2,y:LB.rect.y+LB.rect.h/2})),cdp=await mobile.context().newCDPSession(mobile);
+ await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[touch]});await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:touch.x+6,y:touch.y+6}]});await mobile.waitForTimeout(200);
+ check('mobile touch loupe',await mobile.evaluate(()=>LP.on&&LP.touch));await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+ const reduced=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});watch(reduced);
+ await reduced.goto('http://127.0.0.1:8765/#/ch/6/8/view',{waitUntil:'domcontentloaded'});await reduced.waitForFunction(()=>LB.phase==='shown');
+ check('reduced motion deep viewer',await reduced.evaluate(()=>reduce&&LB.i===7&&LB.ci===5));
+ check('no runtime errors or missing local assets',errors.length===0&&requests.length===0,{errors,requests});
+ fs.writeFileSync(path.join(out,'collection-checks.json'),JSON.stringify({results,errors,requests},null,2));
+ await browser.close();process.exitCode=results.some(r=>!r.pass)?1:0;
+})().catch(async e=>{console.error(e);await browser?.close();process.exitCode=1});
+
